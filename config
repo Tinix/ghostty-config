@@ -1,0 +1,32 @@
+# Configuración de Ghostty
+# Formato: clave = valor (Ghostty no usa secciones [ ... ])
+
+# Fuente (Comic Mono con íconos Nerd Font; la segunda es respaldo)
+font-family = "ComicMonoNF"
+font-family = "Comic Mono"
+font-size = 14
+
+# Colores
+background = #1e1e2e
+foreground = #cdd6f4
+cursor-color = #f38ba8
+
+# Ventana
+title = "Ghostty"
+window-padding-x = 10
+window-padding-y = 5
+# Fondo sólido, sin transparencia
+background-opacity = 1.0
+# Barra de título y bordes (para poder mover y redimensionar la ventana)
+window-decoration = server
+# Sin la barra propia de Ghostty, para que no quede doble con la de XFCE
+gtk-titlebar = false
+
+# Cursor
+cursor-style = block
+
+# Atajos de teclado
+keybind = ctrl+shift+c=copy_to_clipboard
+keybind = ctrl+shift+v=paste_from_clipboard
+keybind = ctrl+t=new_tab
+keybind = ctrl+w=close_tab
