@@ -1,4 +1,4 @@
-![Ghostty logo](assets/ghostty-logo.png)
+<p align="center"><img src="assets/ghostty-logo.png" alt="Ghostty logo" width="128"></p>
 
 # ghostty-config
 
