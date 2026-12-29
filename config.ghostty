@@ -1,13 +1,13 @@
 # Configuración de Ghostty
 # Formato: clave = valor (Ghostty no usa secciones [ ... ])
 
-# Fuente (Comic Mono con íconos Nerd Font; la segunda es respaldo)
-font-family = "ComicMonoNF"
-font-family = "Comic Mono"
-font-size = 14
+# Fuente (Comic Mono con íconos Nerd Font)
+font-family = "ComicShannsMono Nerd Font"
+font-size = 16
+adjust-cell-width = -10%
 
-# Colores (tema Catppuccin Mocha)
-theme = Catppuccin Mocha
+# Colores (tema Batman, definido en themes/batman)
+theme = batman
 
 # Ventana
 title = "Ghostty"

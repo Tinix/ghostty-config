@@ -1,0 +1,32 @@
+# Batman: Gotham black + Bat-signal yellow
+background = 0B0C0F
+foreground = D0D3D9
+cursor-color = FFD60A
+cursor-text = 000000
+selection-background = FFD60A
+selection-foreground = 000000
+
+# black / bright black
+palette = 0=#15171C
+palette = 8=#4A4E57
+# red
+palette = 1=#E63946
+palette = 9=#FF5C69
+# green
+palette = 2=#7A9E6B
+palette = 10=#98BF87
+# yellow (Bat-signal)
+palette = 3=#FFD60A
+palette = 11=#FFE45C
+# blue (Gotham steel)
+palette = 4=#5B7FA6
+palette = 12=#7C9EC4
+# magenta
+palette = 5=#8A6FA8
+palette = 13=#A98BC7
+# cyan
+palette = 6=#5E9AA0
+palette = 14=#80B9BF
+# white / bright white
+palette = 7=#B5BAC4
+palette = 15=#F0F2F5
