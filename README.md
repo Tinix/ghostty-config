@@ -1,3 +1,5 @@
+![Ghostty logo](assets/ghostty-logo.png)
+
 # ghostty-config
 
 My personal configuration for [Ghostty](https://ghostty.org), the terminal emulator, running on FreeBSD with XFCE.
